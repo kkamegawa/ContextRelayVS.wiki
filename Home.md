@@ -8,3 +8,5 @@ Welcome to the ContextRelayVS wiki!
 - [Issue 184: 通常チャットのコンテキストとグラウンディングのドキュメント追補](issue-184-chat-documentation-followup_ja)
 - [Issue 192: Follow the Visual Studio display language in automatic UI mode](issue-192-follow-vs-ui-language)
 - [Issue 192: 自動モードで Visual Studio の表示言語に従う](issue-192-follow-vs-ui-language_ja)
+- [Issue 200: Fix the brokered service audience for automatic UI language](issue-200-brokered-service-audience)
+- [Issue 200: 自動 UI 言語のブローカー サービス audience を修正](issue-200-brokered-service-audience_ja)
