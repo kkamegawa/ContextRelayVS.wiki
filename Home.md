@@ -1,12 +1,25 @@
-Welcome to the ContextRelayVS wiki!
+# ContextRelayVS — Wiki
 
-## Design plans
+[日本語](https://github.com/kkamegawa/ContextRelayVS/wiki/Home_ja)
 
-- [Issue 184: Align ask, attachments, and streaming with the VS Code extension](issue-184-ask-attachments-streaming-parity)
-- [Issue 184: VS Code版に ask・添付・ストリーミング仕様を合わせる](issue-184-ask-attachments-streaming-parity_ja)
-- [Issue 184: Documentation follow-up for plain chat context and grounding](issue-184-chat-documentation-followup)
-- [Issue 184: 通常チャットのコンテキストとグラウンディングのドキュメント追補](issue-184-chat-documentation-followup_ja)
-- [Issue 192: Follow the Visual Studio display language in automatic UI mode](issue-192-follow-vs-ui-language)
-- [Issue 192: 自動モードで Visual Studio の表示言語に従う](issue-192-follow-vs-ui-language_ja)
-- [Issue 200: Fix the brokered service audience for automatic UI language](issue-200-brokered-service-audience)
-- [Issue 200: 自動 UI 言語のブローカー サービス audience を修正](issue-200-brokered-service-audience_ja)
+Welcome to the ContextRelayVS wiki! This page lists implementation plans for this repository, organized by category. Each plan is reviewed and (when needed) corrected before implementation starts, and records the GitHub issue/sub-issues that track the work. A `_ja` suffix marks the Japanese translation of a page. The Date column records the most recent content update of either language page, not the initial approval date.
+
+## Chat and Ask
+
+| Plan | Date | Tracking | 日本語 |
+|---|---|---|---|
+| [Align ask, attachments, and streaming with the VS Code extension](https://github.com/kkamegawa/ContextRelayVS/wiki/issue-184-ask-attachments-streaming-parity) | 2026-09-14 | [Issue #184](https://github.com/kkamegawa/ContextRelayVS/issues/184) | [日本語](https://github.com/kkamegawa/ContextRelayVS/wiki/issue-184-ask-attachments-streaming-parity_ja) |
+| [Documentation follow-up for plain chat context and grounding](https://github.com/kkamegawa/ContextRelayVS/wiki/issue-184-chat-documentation-followup) | 2026-09-19 | [Issue #184](https://github.com/kkamegawa/ContextRelayVS/issues/184) | [日本語](https://github.com/kkamegawa/ContextRelayVS/wiki/issue-184-chat-documentation-followup_ja) |
+
+## UI Language
+
+| Plan | Date | Tracking | 日本語 |
+|---|---|---|---|
+| [Follow the Visual Studio display language in automatic UI mode](https://github.com/kkamegawa/ContextRelayVS/wiki/issue-192-follow-vs-ui-language) | 2026-09-22 | [Issue #192](https://github.com/kkamegawa/ContextRelayVS/issues/192) | [日本語](https://github.com/kkamegawa/ContextRelayVS/wiki/issue-192-follow-vs-ui-language_ja) |
+| [Fix the brokered service audience for automatic UI language](https://github.com/kkamegawa/ContextRelayVS/wiki/issue-200-brokered-service-audience) | 2026-09-22 | [Issue #200](https://github.com/kkamegawa/ContextRelayVS/issues/200) | [日本語](https://github.com/kkamegawa/ContextRelayVS/wiki/issue-200-brokered-service-audience_ja) |
+
+## Search Sources and Tool Window
+
+| Plan | Date | Tracking | 日本語 |
+|---|---|---|---|
+| [SharePoint Embedded retrieval and Visual Studio UI improvements](https://github.com/kkamegawa/ContextRelayVS/wiki/sharepoint-embedded-retrieval-and-ui) | 2026-10-25 | [Issue #223](https://github.com/kkamegawa/ContextRelayVS/issues/223) | [日本語](https://github.com/kkamegawa/ContextRelayVS/wiki/sharepoint-embedded-retrieval-and-ui_ja) |
