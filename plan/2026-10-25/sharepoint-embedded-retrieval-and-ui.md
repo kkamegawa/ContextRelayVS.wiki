@@ -40,8 +40,10 @@ Port opt-in SharePoint Embedded text retrieval from ContextRelay to ContextRelay
   - Settings are saved through a read-merge-write update API guarded by a cross-process named mutex. Every writer uses it: the Options pages in devenv and the out-of-process host.
 - **Activation**:
   - Embedded is active only when it is enabled, the cloud is Global and at least one valid enabled source exists.
-  - Delegated `FileStorageContainer.Selected` is requested only then.
-  - When this scope causes a sign-in failure, the message names the scope and suggests disabling Embedded or adding the permission.
+- **Authentication**:
+  - `/embedded` acquires a dedicated token for delegated `FileStorageContainer.Selected`, following the existing Work IQ token pattern. The scope is never added to the token that the other sources share.
+  - Missing Embedded consent therefore fails only `/embedded`. The message names the scope and points to the owning-app grant and the app registration.
+  - Upstream first added the scope to the shared session, found that missing consent broke every source, and moved to a dedicated session. This plan adopts the fixed design from the start.
   - `Files.Read.All` / `Sites.Read.All` are not added for Embedded-only use until a tenant check proves they are needed.
 - **Command**:
   - `/embedded <natural-language query>` is excluded from `/all`.
@@ -69,6 +71,8 @@ Port opt-in SharePoint Embedded text retrieval from ContextRelay to ContextRelay
 - **Pinning**:
   - The shared store source value is `sharepoint-embedded`, and the schema version moves to 2.
   - The version is shared by all store files, so pins, chat history and the handoff index reset once. There is no migration.
+  - The VS Code extension does not use the shared store yet, so the bump does not affect it.
+  - Readers map the hyphenated value back to the Embedded source explicitly.
   - Metadata keys match upstream: `sourceName`, `containerTypeId`, `extracts`, plus the sensitivity label name and ID. Item keys include the container type.
 - **Grounding**:
   - Pinned Embedded text goes to chat `additionalContext` within the existing budget, to Ask prompts and to handoff documents.
@@ -127,7 +131,7 @@ Port opt-in SharePoint Embedded text retrieval from ContextRelay to ContextRelay
 - **Unit and regression tests**:
   - Request shape and pre-validation.
   - Source selection, cancellation, empty and score-less results, and 400/401/403/404/429.
-  - Scopes and sign-in failure messages.
+  - The dedicated Embedded token (other sources keep working when Embedded consent is missing) and its failure messages.
   - Invalidation, out-of-order responses, cache isolation and non-persistence.
   - Concurrent settings updates, the schema v2 round trip, item keys and grounding targets.
   - Markdown blocks, links, HTML, images, unclosed fences and streaming.
