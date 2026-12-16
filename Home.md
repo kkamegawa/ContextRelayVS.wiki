@@ -23,3 +23,9 @@ Welcome to the ContextRelayVS wiki! This page lists implementation plans for thi
 | Plan | Date | Tracking | 日本語 |
 |---|---|---|---|
 | [SharePoint Embedded retrieval and Visual Studio UI improvements](https://github.com/kkamegawa/ContextRelayVS/wiki/sharepoint-embedded-retrieval-and-ui) | 2026-10-25 | [Issue #223](https://github.com/kkamegawa/ContextRelayVS/issues/223) | [日本語](https://github.com/kkamegawa/ContextRelayVS/wiki/sharepoint-embedded-retrieval-and-ui_ja) |
+
+## Platform and dependencies
+
+| Plan | Date | Tracking | 日本語 |
+|---|---|---|---|
+| [.NET 10 and Visual Studio 18.12+ migration](https://github.com/kkamegawa/ContextRelayVS/wiki/issue-270-dotnet-10-vs-18-12) | 2026-12-16 | [Issue #270](https://github.com/kkamegawa/ContextRelayVS/issues/270) | [日本語](https://github.com/kkamegawa/ContextRelayVS/wiki/issue-270-dotnet-10-vs-18-12_ja) |

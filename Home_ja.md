@@ -23,3 +23,9 @@ ContextRelayVS の Wiki です。このページでは、このリポジトリ�
 | プラン | 日付 | 追跡 | English |
 |---|---|---|---|
 | [SharePoint Embedded 検索と Visual Studio UI の改善](https://github.com/kkamegawa/ContextRelayVS/wiki/sharepoint-embedded-retrieval-and-ui_ja) | 2026-10-25 | [Issue #223](https://github.com/kkamegawa/ContextRelayVS/issues/223) | [English](https://github.com/kkamegawa/ContextRelayVS/wiki/sharepoint-embedded-retrieval-and-ui) |
+
+## 実行環境と依存関係
+
+| プラン | 日付 | 追跡 | English |
+|---|---|---|---|
+| [.NET 10 と Visual Studio 18.12 以降への移行](https://github.com/kkamegawa/ContextRelayVS/wiki/issue-270-dotnet-10-vs-18-12_ja) | 2026-12-16 | [Issue #270](https://github.com/kkamegawa/ContextRelayVS/issues/270) | [English](https://github.com/kkamegawa/ContextRelayVS/wiki/issue-270-dotnet-10-vs-18-12) |
